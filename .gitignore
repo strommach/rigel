@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+rig
+rig.exe
+librigel.a
+librigel.so
+librigel.dylib
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.dSYM/
+
+# Test and benchmark binaries
+tests/test_core
+tests/bench
+examples/embed_c
+
+# Editor / OS junk
+.DS_Store
+*.swp
+*~
